@@ -1,0 +1,7 @@
+# Preserve old Squarespace URLs so Google links and bookmarks don't break
+/home / 301
+/contact /#contact 301
+/frequently-asked-questions /#faq 301
+/how-often-should-you-sharpen /worth-it.html 301
+/buy-new-or-sharpen-1 /worth-it.html 301
+/cart /#pricing 301
